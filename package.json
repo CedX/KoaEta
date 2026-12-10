@@ -19,9 +19,9 @@
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
 		"@types/chai": "^5.2.3",
-		"@types/koa": "^3.0.4",
+		"@types/koa": "^3.0.5",
 		"@types/mocha": "^10.0.10",
-		"@types/node": "^26.6.11",
+		"@types/node": "^26.6.12",
 		"@typescript/native": "npm:typescript@^7.0.2",
 		"chai": "^6.3.0",
 		"globals": "^17.15.0",
